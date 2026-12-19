@@ -1,0 +1,34 @@
+[project]
+name = "flagcontrol"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "assiadot1", email = "baaliassia11@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.165.0",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "redis>=8.2.0",
+    "requests>=2.34.2",
+    "streamlit>=1.67.0",
+    "uvicorn>=0.54.0",
+]
+
+[project.scripts]
+flagcontrol = "flagcontrol:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "fakeredis>=2.41.0",
+    "httpx>=0.28.1",
+    "ruff>=0.17.6",
+]
+[tool.pytest.ini_options]
+pythonpath = ["."]
